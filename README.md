@@ -4,6 +4,36 @@
 
 > 本工具仅面向电脑端（Windows / macOS）使用。手机或平板访问时会显示拦截提示页；请使用电脑上的 Chrome 或 Edge 打开。
 
+## 在线访问
+
+- 已部署地址：<https://sergiosperling103-coder.github.io/codex-deepseek-site/>
+- GitHub 仓库：<https://github.com/sergiosperling103-coder/codex-deepseek-site>
+
+## 更换网址 / 绑定自己的域名
+
+### 方式一：直接换 GitHub Pages 地址（最简单）
+
+修改仓库名即可，网址会变成 `https://<你的GitHub用户名>.github.io/<新仓库名>/`：
+
+1. 打开仓库 Settings → General → Repository name，改名；
+2. 等一两分钟，新地址自动生效，旧地址会失效。
+
+### 方式二：绑定自己的域名（GitHub Pages）
+
+1. 仓库 Settings → Pages → Custom domain，填你的域名（如 `codex.example.com`）；
+2. 去你的域名服务商（阿里云/腾讯云/Cloudflare 等）加 DNS 记录：
+   - 根域名（`example.com`）：添加 4 条 A 记录，指向 `185.199.108.153`、`185.199.109.153`、`185.199.110.153`、`185.199.111.153`；
+   - 子域名（`codex.example.com`）：添加 1 条 CNAME 记录，指向 `sergiosperling103-coder.github.io`；
+3. 回到 GitHub Pages 设置页点 Save，勾选 Enforce HTTPS，等证书自动签发（通常几分钟）；
+4. 也可以直接在仓库根目录放一个 `CNAME` 文件，内容写你的域名，效果相同。
+
+### 方式三：换到 Vercel / Netlify（想用它们自带域名或更方便的域名管理）
+
+1. 把整个 `codex-deepseek-site` 文件夹拖到 [Netlify Drop](https://app.netlify.com/drop)（无需注册就能获得临时域名）；
+2. 或用 Vercel：登录后 New Project → Import 这个文件夹（或 GitHub 仓库）；
+3. 免费域名形如 `xxx.netlify.app` / `xxx.vercel.app`；
+4. 绑定自己的域名：在对应平台的 Domains 设置里添加域名，按平台提示把 CNAME / A 记录加到你的域名服务商即可。
+
 ## 运行方式
 
 - 最简单：直接双击 `index.html`（浏览器打开即可，无需服务器）。
