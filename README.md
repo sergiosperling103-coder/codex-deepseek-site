@@ -6,7 +6,8 @@
 
 ## 在线访问
 
-- 已部署地址：<https://sergiosperling103-coder.github.io/codex-deepseek-site/>
+- 新短地址（推荐）：<https://sergiosperling103-coder.github.io/>
+- 旧地址（会自动跳转到新地址）：<https://sergiosperling103-coder.github.io/codex-deepseek-site/>
 - GitHub 仓库：<https://github.com/sergiosperling103-coder/codex-deepseek-site>
 
 ## 更换网址 / 绑定自己的域名
